@@ -4,4 +4,8 @@
     <Datum>2026-12-09</Datum>
     <Notiz>test</Notiz>
   </Eintrag>
+  <Eintrag>
+    <Datum>2026-12-09</Datum>
+    <Notiz>test 2</Notiz>
+  </Eintrag>
 </Tagebuch>
