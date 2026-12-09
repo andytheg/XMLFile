@@ -1,3 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Tagebuch>
+  <Eintrag>
+    <Datum>2026-12-09</Datum>
+    <Notiz>test</Notiz>
+  </Eintrag>
 </Tagebuch>
